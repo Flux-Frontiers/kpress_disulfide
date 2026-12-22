@@ -1,27 +1,30 @@
-# Release Notes -- v0.2.2
+# Release Notes -- v0.2.3
 
-> Released: 2026-11-08
+> Released: 2026-12-22
 
-The guided tour no longer crawls when it starts from inside a grove. The
-orchard is published at https://flux-frontiers.github.io/kpress_disulfide/
-and its user guide at https://flux-frontiers.github.io/kpress_disulfide/docs/.
+A security update for anyone who runs The Disulfides from a checkout. The
+orchard itself looks and drives as before. It is published at
+https://flux-frontiers.github.io/kpress_disulfide/ and its user guide at
+https://flux-frontiers.github.io/kpress_disulfide/docs/.
 
 ## What changed
 
-**The ring tour leaves a grove at a drive.** Started from a tree, the tour
-used to crawl toward the ring at the off-road pace and brake in the middle of
-the grove to face its sign. It now drives to the ring at full tour speed,
-skips the grove it set out from, and stops at the next grove on the road.
-This is ported from The Forest.
+**A security update for developers.** Vite is now 8.3.7. Versions 8.3.0 to
+8.3.6 let anyone who could reach the dev server run code on the computer
+running it. The published orchard was not affected.
 
-**Docs.** A note warns what an App Store build of this edition would need.
+**The dev server stays on your computer.** `npm run dev` and `make web-dev`
+used to answer the whole network, and now answer only the computer they run
+on. To try the orchard on a phone or iPad, use `npm run dev:lan` or
+`make web-dev-lan`.
 
-**Dependencies.** The web lock is refreshed within the existing ranges; no
-floor changed.
+**A project mark.** The Disulfides has a mark, an icon and a banner in the
+style of the other Flux-Frontiers projects. The logo is unchanged.
 
 ## Upgrading
 
-Nothing to do. The web data is unchanged.
+If you run the orchard from a checkout, run `npm ci` in `web/` to get the
+Vite fix. The web data is unchanged.
 
 ---
 
