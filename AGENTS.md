@@ -167,7 +167,12 @@ Merged on `main`:
   an App Store build of this edition needs.
 - [#35](https://github.com/Flux-Frontiers/kpress_disulfide/pull/35): the
   ring tour drives out of a grove instead of crawling.
-- v0.2.2: this release (the tour fix, a lock refresh).
+- v0.2.2, released 2026-11-08 (the tour fix, a lock refresh).
+- [#38](https://github.com/Flux-Frontiers/kpress_disulfide/pull/38): Vite
+  8.3.7 for a critical advisory.
+- [#39](https://github.com/Flux-Frontiers/kpress_disulfide/pull/39): the
+  dev server answers this computer only; `make web-dev-lan` opens it.
+- v0.2.3: this release (#38, #39, the fleet mark).
 
 Decided by EGS:
 

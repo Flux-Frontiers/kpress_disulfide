@@ -7,6 +7,8 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-22
+
 ### Added
 
 - **A Flux-Frontiers fleet mark.** The arch from The Disulfides' own logo,
