@@ -11,10 +11,11 @@
 #
 # The web orchard (web/):
 #   make web-install   -- npm install
-#   make web-dev       -- Vite dev server on port 5173
+#   make web-dev       -- Vite dev server on port 5173, for this computer only
+#   make web-dev-lan   -- the same, open to your network, to try on a phone or iPad
 #   make web-test      -- the node test suite
 #   make web-build     -- typecheck and production build
-#   make web-preview   -- production build, served like web-dev
+#   make web-preview   -- production build, served on the LAN like web-dev-lan
 #   make web-kill      -- stop every running Vite dev or preview server
 #   make gallery       -- a portrait of each class tree into renders/lines
 #                         (needs make web-dev running and puppeteer-core)
@@ -48,13 +49,16 @@ FOREST_HOME ?=
 FOREST_MEMBERS ?= 12
 FOREST_MIN_MEMBERS ?=
 
-.PHONY: web-install web-dev web-test web-build web-preview web-kill forest demos art gallery web-data-publish
+.PHONY: web-install web-dev web-dev-lan web-test web-build web-preview web-kill forest demos art gallery web-data-publish
 
 web-install:
 	cd web && npm install
 
 web-dev:
 	cd web && npm run dev
+
+web-dev-lan:
+	cd web && npm run dev:lan
 
 web-test:
 	cd web && npm test

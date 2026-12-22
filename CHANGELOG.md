@@ -20,9 +20,12 @@ uses [Semantic Versioning](https://semver.org/).
 
 - **vite 8.3.7** (was 8.3.6) for a critical advisory against 8.3.0-8.3.6:
   anyone on the network could run code on a computer with the dev server
-  open to it, and `npm run dev` opens it. The floor in `web/package.json`
-  is now `^8.3.7`. Run `npm ci` in `web/` in every checkout. The built site
-  is not affected.
+  open to it, as `npm run dev` did until now. The floor in
+  `web/package.json` is now `^8.3.7`. Run `npm ci` in `web/` in every
+  checkout. The built site is not affected.
+- **The web dev server answers this computer only.** `npm run dev` and
+  `make web-dev` no longer listen on the network. To try the orchard on a
+  phone or iPad, use `npm run dev:lan` or `make web-dev-lan`.
 
 ## [0.2.2] - 2026-11-08
 

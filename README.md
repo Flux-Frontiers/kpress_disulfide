@@ -87,7 +87,8 @@ Needs Node 22.
 make web-install   # once
 make web-test      # node test suite
 make web-build     # typecheck and production build
-make web-dev       # dev server on port 5173
+make web-dev       # dev server on port 5173, for this computer only
+make web-dev-lan   # the same, open to your network, for a phone or iPad
 make gallery       # a portrait of each class tree into renders/lines (needs web-dev)
 ```
 
