@@ -16,6 +16,14 @@ uses [Semantic Versioning](https://semver.org/).
   logo and favicon are unchanged. `scripts/build_logo.py` draws the mark, a
   64 px icon and a banner as SVG under `assets/` and writes the PNGs.
 
+### Security
+
+- **vite 8.3.7** (was 8.3.6) for a critical advisory against 8.3.0-8.3.6:
+  anyone on the network could run code on a computer with the dev server
+  open to it, and `npm run dev` opens it. The floor in `web/package.json`
+  is now `^8.3.7`. Run `npm ci` in `web/` in every checkout. The built site
+  is not affected.
+
 ## [0.2.2] - 2026-11-08
 
 ### Changed
