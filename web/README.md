@@ -20,6 +20,9 @@ The orchard reads databases from `public/forests/<slug>/`, written by
 the home disulfide, and `?tree=<id>` opens beside a binary class's tree; see
 the top-level README for the order of choice.
 
+`make web-dev` answers this computer only. `make web-dev-lan` also answers
+other devices on your network, to try the orchard on a phone or iPad.
+
 `make web-test` runs the node tests, and `make web-build` typechecks and
 builds.
 
